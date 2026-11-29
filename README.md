@@ -2,6 +2,8 @@
 
 A Go HTTP load balancer with 5 routing algorithms, health checking, autocannon benchmarking, and a React dashboard.
 
+<img width="1025" height="1594" alt="vectra-diagram" src="https://github.com/user-attachments/assets/719724d3-aca9-4f3c-a9e9-62c0954c4656" />
+
 ## Features
 
 - **5 routing algorithms**: round_robin, healthy_round_robin, least_connections, latency_aware, adaptive_selection
