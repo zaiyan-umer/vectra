@@ -2,7 +2,7 @@
 
 A Go HTTP load balancer with 5 routing algorithms, health checking, autocannon benchmarking, and a React dashboard.
 
-<img width="1025" height="1594" alt="vectra-diagram" src="https://github.com/user-attachments/assets/719724d3-aca9-4f3c-a9e9-62c0954c4656" />
+<img width="1920" height="1440" alt="vectra-dashboard-mock (1)" src="https://github.com/user-attachments/assets/1dcd0e8d-62d4-45f6-b9d6-01efe288c258" />
 
 ## Features
 
@@ -47,3 +47,7 @@ Open the dashboard → "New Benchmark" → set duration (10-120s) and connection
 ## Configuration
 
 See `app/.env.example` and `dashboard/.env.example` for all options.
+
+## Architecture Overview
+
+<img width="1025" height="1594" alt="vectra-diagram" src="https://github.com/user-attachments/assets/db423414-3e6d-4f2e-9106-ddf260b273af" />
